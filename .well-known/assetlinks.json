@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.reliance.romsfleet",
+      "sha256_cert_fingerprints": [
+        "32:8F:BF:C4:FE:0D:57:3E:9A:33:67:8E:98:2D:D3:0C:2F:DC:19:06:2D:84:13:03:25:5B:B1:AB:01:1E:5C:EB"
+      ]
+    }
+  }
+]
